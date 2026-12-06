@@ -10,7 +10,6 @@ theme:
 nav:
   - Home: index.md
   - Design: design.md
-  - v2 (preview): v2.md
   - Threat model: threat-model.md
   - Comparison: comparison.md
   - KAZ case study: kaz-teardown.md
