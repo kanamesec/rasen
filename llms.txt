@@ -1,0 +1,24 @@
+# Rasen
+
+> Rasen (螺旋, Japanese for "helix") is an experimental, open-source hybrid post-quantum key encapsulation mechanism (KEM) and digital signature from Kaname Security. It pairs ML-KEM-768 (FIPS 203) with X25519 and ML-DSA-65 (FIPS 204) with Ed25519, and binds both strands, both parties' keys and the protocol context into one SHA3-256 transcript with a confirmation tag. Implementations in Python, Rust and C are cross-checked against each other. Status: alpha (0.1.0a1), security-reviewed internally, open for public cryptanalysis, not independently audited, not for production.
+
+Rasen adds no new hardness assumption: against a quantum attacker it is exactly as strong as ML-KEM-768 / ML-DSA-65, and against classical attackers both strands must be broken. Licence: AGPL-3.0-only, or a commercial licence from Kaname Security.
+
+Install: `pip install --pre rasen` (Python 3.10+). Rust: `rasen = { git = "https://github.com/kanamesec/rasen" }` (not yet on crates.io; the crates.io name `rasen` belongs to an unrelated project).
+
+## Docs
+
+- [README](https://github.com/kanamesec/rasen/blob/main/README.md): overview, quick start, sizes, benchmarks
+- [Design and wire format](https://github.com/kanamesec/rasen/blob/main/docs/design.md): Rasen-768 v1 KEM and Rasen-Sign v1 specification
+- [Threat model](https://github.com/kanamesec/rasen/blob/main/docs/threat-model.md): what Rasen defends against and what it does not
+- [Comparison](https://github.com/kanamesec/rasen/blob/main/docs/comparison.md): Rasen versus X-Wing, other hybrid KEMs and composite signatures
+- [Rust crate](https://github.com/kanamesec/rasen/blob/main/rust/README.md): pure Rust, `#![forbid(unsafe_code)]`
+- [Website](https://kanamesec.com/rasen/): project page with architecture and benchmarks
+
+## Optional
+
+- [Security report](https://github.com/kanamesec/rasen/blob/main/REPORT.md): review findings and fixes
+- [KAZ case study](https://github.com/kanamesec/rasen/blob/main/docs/kaz-teardown.md): analysis of a non-standard PQC proposal
+- [Changelog](https://github.com/kanamesec/rasen/blob/main/CHANGELOG.md)
+- [Security policy](https://github.com/kanamesec/rasen/blob/main/SECURITY.md)
+- [Kagi](https://github.com/kanamesec/kagi): Kaname Security's standards-only hybrid PQC library (HPKE over X-Wing, RFC 10073 composite signatures), for production-track use

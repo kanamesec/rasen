@@ -18,8 +18,10 @@
 
 </div>
 
-Rasen pairs the NIST post-quantum standards with the best-studied classical
-curves and binds them into one key exchange and one signature. Every byte of
+**Rasen is an open-source hybrid post-quantum key exchange (KEM) and digital
+signature, from Kaname Security.** It pairs the NIST post-quantum standards
+(ML-KEM-768 and ML-DSA-65) with the best-studied classical curves (X25519 and
+Ed25519) and binds them into one key exchange and one signature. Every byte of
 both strands, both parties' keys and your protocol context goes through a
 single SHA3-256 transcript, so nothing can be swapped, stripped or replayed
 without the receiver noticing.
@@ -273,6 +275,14 @@ breaks are credited in the changelog.
 - [Technical report and claims ledger](REPORT.md)
 - [Case study: smooth-order groups (KAZ)](docs/kaz-teardown.md), with a
   runnable model in `src/rasen/kaz.py`
+- [llms.txt](llms.txt): a short summary for AI assistants and search agents
+- [How to cite Rasen](CITATION.cff)
+
+## Related projects
+
+- [Kagi](https://github.com/kanamesec/kagi): Kaname Security's standards-only
+  hybrid post-quantum library (HPKE over X-Wing and MLKEM1024-P384, RFC 10073
+  composite signatures), for teams that want only published IETF constructions.
 
 ## Enterprise support
 
