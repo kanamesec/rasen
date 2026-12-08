@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use or analyse Rasen, please cite it as below."
+title: "Rasen: a two-strand hybrid post-quantum KEM and signature"
+abstract: >-
+  Rasen is an experimental hybrid post-quantum key encapsulation mechanism and
+  digital signature. It pairs ML-KEM-768 (FIPS 203) with X25519 and ML-DSA-65
+  (FIPS 204) with Ed25519, binding both strands, both parties' keys and the
+  protocol context into a single SHA3-256 transcript with a confirmation tag.
+  Reference implementations in Python, Rust and C. Alpha, open for public
+  cryptanalysis, not independently audited.
+type: software
+authors:
+  - given-names: Mohammad
+    family-names: Saad
+    affiliation: Kaname Security
+repository-code: "https://github.com/kanamesec/rasen"
+url: "https://kanamesec.com/rasen/"
+license: AGPL-3.0-only
+version: 0.1.0a1
+date-released: 2026-11-30
+keywords:
+  - post-quantum cryptography
+  - hybrid KEM
+  - ML-KEM
+  - ML-DSA
+  - X25519
+  - Ed25519
+  - key encapsulation
+  - digital signatures
